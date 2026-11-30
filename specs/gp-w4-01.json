@@ -1,0 +1,36 @@
+[
+  {
+    "id": "gp-w4-01",
+    "format": "post",
+    "template": "steps",
+    "colour": "coral",
+    "kicker": "for you",
+    "headline": "Real help, start to finish.",
+    "steps": [
+      [
+        "Ask",
+        "Tell us what you need: your home, your family, your will or your savings."
+      ],
+      [
+        "Meet your broker",
+        "One person picks it up. No being passed around."
+      ],
+      [
+        "Let them do the work",
+        "From the first chat to the finish line."
+      ]
+    ],
+    "note": "Free to you when your employer offers get perks.",
+    "button": "Ask your HR team",
+    "warning": true
+  },
+  {
+    "id": "gp-w4-01-preview",
+    "format": "preview",
+    "image": "gp-w4-01",
+    "date": "Tue 8 Dec",
+    "pillar": "Employee value",
+    "linkedin": "Asking for help with money can feel like hard work. Who do you call? Where do you start? Will you be passed from one person to the next?\n\nWith Get Perks, it works like this.\n\n1. You tell us what you need help with: buying or remortgaging a home, protecting your family, writing a will or planning your savings.\n2. A broker picks it up. One point of contact, no being passed around.\n3. They do the work for you, from the first conversation to the finish line.\n\nIt is free to you because your employer covers it. Not sure if your workplace offers it? Ask your HR team, or point them to getperks.co.uk\n\nYour home may be repossessed if you do not keep up repayments on your mortgage.\n\n#EmployeeBenefits #FinancialWellbeing #MoneyMatters",
+    "instagram": "Need help with your home, your family, your will or your savings? Tell us what you need and a broker does the work for you, start to finish 💚 Free when your employer offers Get Perks. Ask your HR team.\n\nYour home may be repossessed if you do not keep up repayments on your mortgage.\n\n#getperks #employeebenefits #moneymatters #financialwellbeing"
+  }
+]

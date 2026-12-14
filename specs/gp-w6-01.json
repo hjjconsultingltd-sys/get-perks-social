@@ -1,0 +1,36 @@
+[
+  {
+    "id": "gp-w6-01",
+    "format": "post",
+    "template": "steps",
+    "colour": "coral",
+    "kicker": "money tip",
+    "headline": "Your new year money check-in.",
+    "steps": [
+      [
+        "Your mortgage",
+        "Know when your deal ends. Start looking around six months before."
+      ],
+      [
+        "Your cover",
+        "Check your protection still fits the life you have now."
+      ],
+      [
+        "Your will",
+        "Make sure it still says what you want."
+      ]
+    ],
+    "note": "Free to you when your employer offers get perks.",
+    "button": "Ask your HR team",
+    "warning": true
+  },
+  {
+    "id": "gp-w6-01-preview",
+    "format": "preview",
+    "image": "gp-w6-01",
+    "date": "Tue 22 Dec",
+    "pillar": "Money tip",
+    "linkedin": "A new year is a good moment for a quick money check-in. Three things worth a look:\n\n1. Your mortgage. Do you know when your current deal ends? Note the date, and start looking around six months before it does.\n2. Your protection. Moving home, a new baby or a new job can all change what your family would need. Check your cover still fits.\n3. Your will. If you have one, make sure it still says what you want. If you do not, the law decides who inherits.\n\nNone of this takes long, and it is easier with someone in your corner.\n\nFor employers, this is part of what Get Perks offers your people: free help with mortgages, protection and wills from brokers who do the work, start to finish.\n\ngetperks.co.uk\n\nYour home may be repossessed if you do not keep up repayments on your mortgage.\n\n#FinancialWellbeing #EmployeeBenefits #MoneyMatters",
+    "instagram": "New year money check-in 🗓️ Know when your mortgage deal ends, check your protection still fits, and make sure your will says what you want. If your employer offers Get Perks, help with all three is free.\n\nYour home may be repossessed if you do not keep up repayments on your mortgage.\n\n#moneytips #financialwellbeing #getperks"
+  }
+]

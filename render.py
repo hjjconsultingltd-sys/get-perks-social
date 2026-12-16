@@ -21,6 +21,8 @@ warning: true adds the mortgage repossession warning. It is required on any page
 
 LinkedIn uploads: a file uploads/<name>.json {"png": "<page id>", "upload_url": "...", "image_urn": "..."}
 makes this script PUT out/<png>.png to upload_url and write out/uploads/<name>.json {"ok": true|false, ...}.
+Video: {"video": "video/<id>.mp4", "video_urn": "...", "parts": [{"upload_url", "first_byte", "last_byte"}]} PUTs each
+byte range and writes {"ok", "etags": [...], "video_urn"} for LinkedIn's finalizeUpload.
 """
 import argparse, glob, hashlib, html, json, os, subprocess, sys, tarfile, io, urllib.request
 
@@ -315,10 +317,21 @@ def process_uploads():
         job = json.load(open(f))
         res = {"ok": False}
         try:
-            data = open(os.path.join(OUT, job["png"] + ".png"), "rb").read()
-            req = urllib.request.Request(job["upload_url"], data=data, method="PUT", headers={"Content-Type": "application/octet-stream"})
-            with urllib.request.urlopen(req) as r:
-                res = {"ok": 200 <= r.status < 300, "status": r.status, "image_urn": job.get("image_urn")}
+            if "video" in job:
+                # LinkedIn multi-part video upload: PUT each byte range, keep the ETags for finalizeUpload.
+                blob = open(os.path.join(ROOT, job["video"]), "rb").read()
+                etags, statuses = [], []
+                for p in job["parts"]:
+                    req = urllib.request.Request(p["upload_url"], data=blob[p["first_byte"]:p["last_byte"] + 1], method="PUT", headers={"Content-Type": "application/octet-stream"})
+                    with urllib.request.urlopen(req) as r:
+                        statuses.append(r.status)
+                        etags.append((r.headers.get("ETag") or "").strip('"'))
+                res = {"ok": all(200 <= s < 300 for s in statuses) and all(etags), "statuses": statuses, "etags": etags, "video_urn": job.get("video_urn")}
+            else:
+                data = open(os.path.join(OUT, job["png"] + ".png"), "rb").read()
+                req = urllib.request.Request(job["upload_url"], data=data, method="PUT", headers={"Content-Type": "application/octet-stream"})
+                with urllib.request.urlopen(req) as r:
+                    res = {"ok": 200 <= r.status < 300, "status": r.status, "image_urn": job.get("image_urn")}
         except Exception as e:
             res = {"ok": False, "error": str(e)}
         json.dump(res, open(done, "w"), indent=2)

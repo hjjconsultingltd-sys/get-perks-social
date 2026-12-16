@@ -1,0 +1,16 @@
+{
+  "ok": true,
+  "statuses": [
+    200,
+    200,
+    200,
+    200
+  ],
+  "etags": [
+    "/ambry-video/signedId/AQJR5mGyUq8jowAAAaJ_o0HXHxsY_oE05p9qW1XrMjpHAn6PrEGZGQdFpUd53GTxmR8wMUjuipu0k-8gi9lDrVGXiPOn-Fbh2qRAUocB4S61RdMfavu3nhiywwr4u9kT8W9E8jgcILHzwDrByuT7XLMq7U6CD31E5cqZgZrcKvSFYsibe0LYxGf09yMWeRPC6RzGQcu41JT_18rAiCSZ-5v9ZQ5_umS0Jh1iaQYqALnQ4lwG63Okrc6vruNQbAAlGwSG80_YJi8.bin",
+    "/ambry-video/signedId/AQJOciAd56u6MwAAAaJ_o0Kx6qW_BLBZY-8AvbMNxiKvq_jfL8_jMP9LCV85SskZalV9_1rWkYTMgvOE2ESRZM8blxTkhKoqJ6PtxzP8qPP2bLHyAq7u9JQOgPJdCOsLciOInV3N4VmhDwhpLIl_C6Bm3m3gHY1-5ZKa_UPYtHxX5CiLaYstTMbsGXb31epoC644vBqgcoCPO9ayiks7LroYWk6q9yNGflcLI5g6drDLpdHjDetObVy7AxUdS86Atff7uiOwmwo.bin",
+    "/ambry-video/signedId/AQJjFmUfeutQ0wAAAaJ_o0Nk-ZQqtcgyh2eyUpYpRaGCS8QOspah0ZwzQdz_fJUImROe9pQF6t2gg9VrMqsCBDH61FiHHBw4Ylk2d3UPka3KrZxqzd70ZX-SDZ1PSWu5pg8gy2qmEWdPGq6TCnjJxvWKkLAG61YMYKTpAAXsJzJcxMxPynVY7h4Z6NdLCnLqcUHF57Hc8tjX8qq7bP3xJ5URN_ePy0fGKTUr3-XLb9u44dwbRLF3NIIrUdJ8sD6ajmdxK2r0DE0.bin",
+    "/ambry-video/signedId/AQLHKnFdfCpDtwAAAaJ_o0xfzmHfsVw6BYyphloUMNqZfTMlBtEPf_GUcmAgSyc7ncI_4DR1MBqZNVXvczfoT6ogMdsE9hVAMpyoirn52Nalhby1pkcDr6Q18aJCH0l_HbKDFVc53Q2NqoMEIohNGhp99TMNOCVqhIvASxZbsnbHIGmvQH-LrKVcactE_j1QSZ2qiEJdhBe9-WpXG9Lf2LPK-SynaPf9UCAwT-g34BAtZsffpQEK5ChfPciXU-DC7GzeEWLdM9U.bin"
+  ],
+  "video_urn": "urn:li:video:D5610AQErRzhXbcPerw"
+}

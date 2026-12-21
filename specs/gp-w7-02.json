@@ -1,0 +1,40 @@
+[
+  {
+    "id": "gp-w7-02",
+    "format": "post",
+    "template": "tiles",
+    "colour": "coral",
+    "kicker": "for you",
+    "headline": "Big plans for the new year?",
+    "tiles": [
+      [
+        "house",
+        "A new home"
+      ],
+      [
+        "shield",
+        "Your family"
+      ],
+      [
+        "will",
+        "Your will"
+      ],
+      [
+        "wealth",
+        "Your savings"
+      ]
+    ],
+    "note": "Free to you when your employer offers get perks.",
+    "button": "Ask your HR team",
+    "warning": true
+  },
+  {
+    "id": "gp-w7-02-preview",
+    "format": "preview",
+    "image": "gp-w7-02",
+    "date": "Wed 30 Dec",
+    "pillar": "Employee value",
+    "linkedin": "Big plans for the new year?\n\nMaybe this is the year you buy your first home, or remortgage when your deal ends. Maybe you want to make sure your family would be looked after, finally write a will, or put a plan in place for your savings.\n\nWhatever is on your list, it is easier with someone in your corner. If your employer offers Get Perks, a broker does the work for you, from the first conversation to the finish line. One point of contact, no being passed around.\n\nIt is free to you because your employer covers it. Not sure if your workplace offers it? Ask your HR team, or point them to getperks.co.uk\n\nYour home may be repossessed if you do not keep up repayments on your mortgage.\n\n#EmployeeBenefits #FinancialWellbeing #MoneyMatters",
+    "instagram": "Big plans for the new year? 🏡 A new home, your family, your will or your savings. If your employer offers Get Perks, a broker does the work for you, free. Ask your HR team.\n\nYour home may be repossessed if you do not keep up repayments on your mortgage.\n\n#getperks #employeebenefits #moneymatters #financialwellbeing"
+  }
+]
